@@ -28,3 +28,7 @@ MUDcast lets players and MUDs broadcast crisp, selectable UTF-8 ANSI text alongs
 - Explore the codebase & run a local hub: [`mudcast/mudcast`](https://github.com/mudcast/mudcast)
 - Good first tasks & RFC process: [`CONTRIBUTING.md`](https://github.com/mudcast/mudcast/blob/main/CONTRIBUTING.md)
 - Milestone priorities: [`ROADMAP.md`](https://github.com/mudcast/mudcast/blob/main/ROADMAP.md)
+
+---
+
+If you like this project, please consider donating to [withmorehope.org](https://withmorehope.org).
