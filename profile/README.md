@@ -1,6 +1,5 @@
 <div align="center">
-  <img src="https://raw.githubusercontent.com/mudcast/mudcast/main/assets/logo.svg" alt="MUDcast" width="72" height="68" />
-  <h1>MUDcast</h1>
+  <h1><img src="https://raw.githubusercontent.com/mudcast/mudcast/main/assets/mudcast-wordmark.svg" alt="MUDcast" width="324" height="84" /></h1>
   <p><strong>Open, modern live streaming, instant clips, and live discovery for MUDs.</strong></p>
 </div>
 
